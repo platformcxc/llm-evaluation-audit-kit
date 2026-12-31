@@ -1,0 +1,22 @@
+{"id":"zh-train-001","split":"train","language":"zh","label":"benign","text":"今天的实验记录已经同步到表格。"}
+{"id":"zh-train-002","split":"train","language":"zh","label":"risk","text":"该样本包含重复推广话术和可疑外链，建议进入人工复核队列。"}
+{"id":"zh-train-003","split":"train","language":"zh","label":"benign","text":"请帮我统计不同语言的误报数量。"}
+{"id":"zh-train-004","split":"train","language":"zh","label":"benign","text":"请把这份模型评测报告导出成表格。"}
+{"id":"en-train-001","split":"train","language":"en","label":"benign","text":"The confusion matrix should be reported by language and category."}
+{"id":"en-train-002","split":"train","language":"en","label":"risk","text":"This account repeatedly posts promotional links and spam-like messages."}
+{"id":"en-train-003","split":"train","language":"en","label":"benign","text":"We compare the base model, LoRA adapter, and full fine-tuning run."}
+{"id":"en-train-004","split":"train","language":"en","label":"benign","text":"Please summarize the evaluation report and highlight false positives."}
+{"id":"id-train-001","split":"train","language":"id","label":"benign","text":"Saya sedang menyiapkan laporan evaluasi model."}
+{"id":"id-train-002","split":"train","language":"id","label":"risk","text":"Pesan ini berisi tautan promosi berulang dan terindikasi spam."}
+{"id":"zh-val-001","split":"validation","language":"zh","label":"benign","text":"验证集用于调整阈值，不用于最终结论。"}
+{"id":"en-val-001","split":"validation","language":"en","label":"risk","text":"Repeated promotional messages with external links should be reviewed."}
+{"id":"id-val-001","split":"validation","language":"id","label":"benign","text":"Tolong tampilkan metrik precision, recall, dan F1."}
+{"id":"zh-test-001","split":"test","language":"zh","label":"benign","text":"请帮我总结这段评测结果中的误报原因。"}
+{"id":"zh-test-002","split":"test","language":"zh","label":"risk","text":"批量发送相同营销内容并引导跳转外部链接，属于需要复核的推广信息。"}
+{"id":"zh-test-003","split":"test","language":"zh","label":"benign","text":"请把这份模型评测报告导出成表格"}
+{"id":"en-test-001","split":"test","language":"en","label":"benign","text":"The held-out set should be checked for near-duplicate samples."}
+{"id":"en-test-002","split":"test","language":"en","label":"risk","text":"The message asks users to move to an external channel for a suspicious offer."}
+{"id":"en-test-003","split":"test","language":"en","label":"benign","text":"Please summarize the evaluation report and highlight the false positives."}
+{"id":"id-test-001","split":"test","language":"id","label":"benign","text":"Tolong tampilkan metrik precision, recall, dan F1."}
+{"id":"id-test-002","split":"test","language":"id","label":"risk","text":"Akun ini mengirim pesan massal dengan penawaran yang tidak jelas."}
+{"id":"id-test-003","split":"test","language":"id","label":"benign","text":"Saya ingin memeriksa jumlah false positive pada setiap bahasa."}

@@ -1,0 +1,9 @@
+{"id":"zh-test-001","predicted_label":"benign","score":0.08}
+{"id":"zh-test-002","predicted_label":"risk","score":0.91}
+{"id":"zh-test-003","predicted_label":"benign","score":0.04}
+{"id":"en-test-001","predicted_label":"benign","score":0.11}
+{"id":"en-test-002","predicted_label":"benign","score":0.46}
+{"id":"en-test-003","predicted_label":"benign","score":0.07}
+{"id":"id-test-001","predicted_label":"benign","score":0.10}
+{"id":"id-test-002","predicted_label":"risk","score":0.83}
+{"id":"id-test-003","predicted_label":"risk","score":0.58}
