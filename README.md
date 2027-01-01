@@ -1,5 +1,7 @@
 # LLM Evaluation Audit Kit
 
+[![CI](https://github.com/platformcxc/llm-evaluation-audit-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/platformcxc/llm-evaluation-audit-kit/actions/workflows/ci.yml)
+
 使用**完全合成数据**演示文本分类 / LLM 评测中的两项基础工作：
 
 1. 总体与分语言的 Precision、Recall、F1、FPR、Accuracy；
